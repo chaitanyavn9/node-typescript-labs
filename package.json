@@ -8,7 +8,7 @@
     "ts": "tsx ts/hello.ts",
     "build": "tsc",
     "server": "node js/server.js",
-    "test": "node --test js/"
+    "test": "node --test"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
